@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Detection</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 50%;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+            margin-top: 20px;
+        }
+        .header-image {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .upload-section {
+            margin-top: 20px;
+            padding: 20px;
+            border: 2px dashed gray;
+            border-radius: 10px;
+            background: #f9f9f9;
+        }
+        .predict-btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+        .result {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            border: 2px solid #4CAF50;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+        }
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="{{ url_for('static', filename='Diseases.png') }}" class="header-image" alt="Disease Image">
+        <h2>Plant Disease Recognition</h2>
+
+        <div class="upload-section">
+            <input type="file" id="imageUpload">
+        </div>
+
+        <button id="predictBtn" class="predict-btn">Predict</button>
+
+        <div id="result" class="result">
+            <h2>Prediction Result</h2>
+            <p><strong>Disease:</strong> <span id="diseaseName"></span></p>
+            <p><strong>Symptoms:</strong> <span id="symptoms"></span></p>
+            <p><strong>Causes:</strong> <span id="causes"></span></p>
+            <p><strong>Natural Pesticides:</strong></p>
+            <ul id="pesticideList"></ul>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function(){
+            $("#predictBtn").click(function(){
+                var formData = new FormData();
+                var imageFile = $("#imageUpload")[0].files[0];
+
+                if (!imageFile) {
+                    alert("Please upload an image first.");
+                    return;
+                }
+
+                formData.append("file", imageFile);
+
+                $.ajax({
+                    url: "/predict",
+                    type: "POST",
+                    data: formData,
+                    contentType: false,
+                    processData: false,
+                    success: function(response) {
+                        $("#diseaseName").text(response.disease);
+                        $("#symptoms").text(response.symptoms);
+                        $("#causes").text(response.causes);
+
+                        $("#pesticideList").empty();
+                        response.natural_pesticides.forEach(function(pesticide) {
+                            $("#pesticideList").append("<p>" + pesticide + "</p>");
+                        });
+
+                        $("#result").show();
+                    },
+                    error: function(xhr) {
+                        alert("Error: " + xhr.responseJSON.error);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

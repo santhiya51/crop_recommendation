@@ -1,0 +1,294 @@
+{
+    "Apple___Apple_scab": {
+    "symptoms": "Dark, scaly lesions on leaves and fruit. Leaves may curl and drop prematurely.",
+    "causes": "Caused by the fungus *Venturia inaequalis*, which thrives in cool, wet conditions.",
+    "natural_pesticides": [
+        "Neem oil - Antifungal properties help control fungal spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+        "Baking soda spray - Disrupts fungal growth on leaves.Mix 1 tablespoon of baking soda in 1 gallon of water.",
+        "Garlic extract - Natural antifungal agent to prevent infection.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil.",
+        "Compost tea - Strengthens plant immunity and suppresses fungal growth.Mix 1 part compost to 5 parts water (e.g., 1 cup compost to 5 cups water)."
+    ]
+    
+},
+   "Apple___Black_rot": {
+    "symptoms": "Dark brown spots on leaves that enlarge and form concentric rings. Fruit develops sunken black lesions.",
+    "causes": "Caused by the fungus *Botryosphaeria obtusa*, which spreads through infected plant debris and wet conditions.",
+    "natural_pesticides": [
+        "Copper sulfate - Helps suppress fungal growth. Mix 1-2 tablespoons of copper sulfate in 1 gallon of water (adjust based on product concentration)",
+        "Bordeaux mixture - Traditional organic fungicide effective against black rot.Mix 1 pound of copper sulfate with 1 pound of hydrated lime in 1 gallon of water.",
+        "Neem oil - Prevents fungal spore germination.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+        "Garlic spray - Acts as a natural antifungal agent.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil"
+    ]       
+},
+    "Apple___Cedar_apple_rust": {
+    "symptoms": "Yellow-orange spots on leaves that enlarge over time. Severe infections cause leaf drop and fruit damage.",
+    "causes": "Caused by the fungus *Gymnosporangium juniperi-virginianae*, which requires both apple and juniper trees to complete its life cycle.",
+    "natural_pesticides": [
+        "Sulfur spray - Effective organic fungicide for rust diseases.use about 2-4 tablespoons per gallon of water.",
+        "Compost tea - Boosts plant immunity and suppresses fungal growth.Use 1 part compost to 5 parts water, aerating for 24-48 hours if possible.Steep compost in water, aerate (optional), strain, and apply immediately to plants or soil.",
+        "Baking soda spray - Alters leaf pH to make it less hospitable for fungi.Mix 1 tablespoon of baking soda in 1 gallon of water. Repeat every 7-10 days."
+    ]
+},
+    "Apple___healthy": {
+    "symptoms": "No visible disease symptoms. Leaves are green, and fruit develops normally.",
+    "causes": "Healthy plant with proper care and no fungal, bacterial, or viral infections.",
+    "natural_pesticides": [
+        "Neem oil - Preventative treatment to keep pests and fungi away.",
+        "Companion planting - Grow garlic or marigold nearby to deter pests.",
+        "Proper pruning - Ensures good air circulation to prevent fungal growth."
+    ]
+},
+   "Blueberry___healthy": {
+    "symptoms": "No visible disease symptoms. Leaves are green, and fruit develops normally.",
+    "causes": "Healthy plant with proper care, optimal soil conditions, and no fungal or bacterial infections.",
+    "natural_pesticides": [
+        "Regular pruning - Improves air circulation and prevents disease.",
+        "Soil nutrition - Maintain acidic soil (pH 4.5-5.5) with organic compost.",
+        "Mulching - Helps retain soil moisture and suppresses weeds."
+    ]
+},
+    "Cherry_(including_sour)___Powdery_mildew": {
+    "symptoms": "White powdery spots on leaves, buds, and fruit. Infected leaves may curl and drop prematurely.",
+    "causes": "Caused by the fungus *Podosphaera clandestina*, which thrives in warm, dry conditions with high humidity.",
+    "natural_pesticides": [
+        "Milk spray - Contains natural compounds that inhibit fungal growth.Mix 1 part milk (preferably whole milk) to 2-3 parts water.Repeat this for every after 7-10 days",
+        "Sulfur spray - A traditional organic fungicide effective against powdery mildew.Use about 2-4 tablespoons per gallon of water.Apply as a foliar spray foe evry 7-14 days",
+        "Baking soda solution - Alters leaf pH to create an inhospitable environment for fungi.Mix 1 tablespoon of baking soda in 1 gallon of water.Repeat every 7-10 days"
+    ]
+},
+    "Cherry_(including_sour)___healthy": {
+        "symptoms": "No adverse symptoms; cherries contribute to overall well-being and health.",
+        "causes": "Cherries are naturally rich in vitamins, antioxidants, and beneficial compounds that promote health.",
+        "natural_pesticides": [
+            "Not applicable, as cherries being healthy does not require treatment."
+        ]
+    },
+    "Corn_(maize)___Cercospora_leaf_spot_Gray_leaf_spot": {
+        "symptoms": "Small, rectangular, grayish-brown lesions on leaves that expand and merge over time, leading to reduced photosynthesis and premature leaf death.",
+        "causes": "Caused by the fungus *Cercospora zeae-maydis*, which thrives in warm, humid conditions and spreads through infected crop residue and windborne spores.",
+        "natural_pesticides": [
+            "Neem oil - Acts as an antifungal and prevents spore germination.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+            "Copper-based fungicides - Helps control fungal growth and prevent spread.Mix 3-4 g of copper-based fungicide per liter of water and spray every 7-10 days, avoiding flowering stage.",
+            "Baking soda solution - Alters leaf surface pH, making it inhospitable for fungal growth.Use about 1-2 tablespoons per gallon of water. Spray on plants every 7-10 days .",
+            "Compost tea - Enhances plant immunity and suppresses fungal infections.Mix 1 part compost to 5 parts water (e.g., 1 cup compost to 5 cups water)."
+        ]
+    },
+    "Corn_(maize)___Common_rust": {
+        "symptoms": "Reddish-brown pustules on leaves.",
+        "causes": "Caused by *Puccinia sorghi*.",
+        "natural_pesticides": ["Sulfur spray-A traditional organic fungicide effective against powdery mildew.Use about 2-4 tablespoons per gallon of water.Apply as a foliar spray foe evry 7-14 days",
+         "Compost tea-Enhances plant immunity and suppresses fungal infections.Mix 1 part compost to 5 parts water (e.g., 1 cup compost to 5 cups water)."]
+    },
+    "Corn_(maize)___Northern_Leaf_Blight": {
+        "symptoms": "Cigar-shaped brown lesions on leaves.",
+        "causes": "Caused by *Exserohilum turcicum*.",
+        "natural_pesticides": ["Baking soda spray-Alters leaf surface pH, making it inhospitable for fungal growth.Use about 1-2 tablespoons per gallon of water. Spray on plants every 7-10 days .",
+         "Neem oil-Acts as an antifungal and prevents spore germination.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water."]
+    },
+    "Corn_(maize)___healthy": {
+        "symptoms": "No visible disease symptoms.",
+        "causes": "Healthy plant.",
+        "natural_pesticides": ["Maintain soil fertility"]
+    },
+    "Grape___Black_rot": {
+        "symptoms": "Black spots on leaves and fruit.",
+        "causes": "Caused by *Guignardia bidwellii*.",
+        "natural_pesticides": ["Neem oil-Acts as an antifungal and prevents spore germination.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+         "Bordeaux mixture-Traditional organic fungicide effective against black rot.Mix 1 pound of copper sulfate with 1 pound of hydrated lime in 1 gallon of water."]
+    },
+    "Grape___Esca_(Black_Measles)": {
+        "symptoms": "Dark streaks in wood, leaf chlorosis.",
+        "causes": "Caused by *Phaeomoniella chlamydospora*.",
+        "natural_pesticides": ["Trichoderma-based biofungicides-Mix 5 grams or 5 ml of Trichoderma formulation per liter of water.Dissolve the powder or liquid in clean water, stir well, and apply to soil or spray on affected plant areas."]
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+        "symptoms": "Brown leaf spots with yellow halos.",
+        "causes": "Caused by *Pseudopezicula tetraspora*.",
+        "natural_pesticides": ["Copper sulfate-Helps suppress fungal growth. Mix 1-2 tablespoons of copper sulfate in 1 gallon of water (adjust based on product concentration)", 
+        "Garlic spray-Acts as a natural antifungal agent.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil"]
+    },
+    "Grape___healthy": {
+        "symptoms": "No visible disease symptoms.",
+        "causes": "Healthy plant.",
+        "natural_pesticides": ["Prune diseased leaves, ensure proper drainage"]
+    },
+    "Orange___Haunglongbing_(Citrus_greening)": {
+        "symptoms": "Yellow blotchy leaves, small bitter fruit.",
+        "causes": "Caused by *Candidatus Liberibacter* bacteria.",
+        "natural_pesticides": ["Neem oil-Has antibacterial properties that help reduce the spread of bacteria.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+         "Ladybug predators-Use approx. 1,000-1,500 ladybugs per 100 sq. ft., and release them at dusk after spraying plants with water to help them settle and stay."]
+    },
+    "Peach___Bacterial_spot": {
+        "symptoms": "Small water-soaked lesions on leaves.",
+        "causes": "Caused by *Xanthomonas campestris*.",
+        "natural_pesticides": ["Copper-based sprays-Use 2-3 grams of copper-based fungicide (like copper oxychloride) per liter of water.spray evenly on the foliage during early morning or late afternoon.", 
+        "Baking soda-Disrupts fungal growth on leaves.Mix 1 tablespoon of baking soda in 1 gallon of water."]
+    },
+    "Peach___healthy": {
+        "symptoms": "No visible disease symptoms.",
+        "causes": "Healthy plant.",
+        "natural_pesticides": ["Use organic compost, proper pruning"]
+    },
+        "Pepper,_bell___Bacterial_spot": {
+            "symptoms": "Small, water-soaked spots on leaves and fruit that enlarge into dark, sunken lesions with yellow halos. Severe infections cause leaf drop and fruit deformities.",
+            "causes": "Caused by the bacterium *Xanthomonas campestris pv. vesicatoria*, which spreads through infected seeds, splashing water, and high humidity conditions.",
+            "natural_pesticides": [
+                "Copper-based sprays - Helps suppress bacterial growth and prevent further infection.Use 2-3 grams of copper-based fungicide (like copper oxychloride) per liter of water.spray evenly on the foliage during early morning or late afternoon.",
+                "Neem oil - Has antibacterial properties that help reduce the spread of bacteria.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+                "Baking soda solution - Disrupts fungal growth on leaves.Mix 1 tablespoon of baking soda in 1 gallon of water.",
+                "Garlic extract - Contains natural antibacterial compounds that inhibit bacterial growth.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil."
+            ]
+        },
+            "Pepper,_bell___healthy": {
+                "symptoms": "No adverse symptoms; healthy bell peppers exhibit vibrant green, red, yellow, or orange colors with firm texture and glossy skin.",
+                "causes": "Bell peppers are naturally rich in vitamins A, C, and E, antioxidants, and fiber, contributing to overall health and well-being.",
+                "natural_pesticides": [
+                    "Not applicable, as healthy bell peppers do not require treatment."
+                ]
+            },
+    "Potato___Early_blight": {
+        "symptoms": "Brown concentric ring spots on leaves.",
+        "causes": "Caused by *Alternaria solani*.",
+        "natural_pesticides": ["Neem oil-Disrupts fungal reproduction and prevents spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+         "Baking soda spray-Disrupts fungal growth on leaves.Mix 1 tablespoon of baking soda in 1 gallon of water."]
+    },
+    "Potato___Late_blight": {
+        "symptoms": "Water-soaked lesions on leaves, turning brown.",
+        "causes": "Caused by *Phytophthora infestans*.",
+        "natural_pesticides": ["Copper sulfate-Helps suppress fungal growth. Mix 1-2 tablespoons of copper sulfate in 1 gallon of water (adjust based on product concentration)",
+         "Compost tea-Strengthens plant immunity and suppresses fungal growth.Mix 1 part compost to 5 parts water (e.g., 1 cup compost to 5 cups water)."]
+    },
+    "Potato___healthy": {
+        "symptoms": "No visible disease symptoms.",
+        "causes": "Healthy plant.",
+        "natural_pesticides": ["Crop rotation, good soil drainage"]
+    },
+        "Raspberry___healthy": {
+            "symptoms": "No adverse symptoms; healthy raspberries are plump, brightly colored, and free from mold or shriveling.",
+            "causes": "Raspberries are naturally rich in vitamins C and K, antioxidants, fiber, and essential minerals, promoting overall health and well-being.",
+            "natural_pesticides": [
+                "Not applicable, as healthy raspberries do not require treatment."
+            ]
+        },
+
+        "Soybean___healthy": {
+              "symptoms": "No adverse symptoms; healthy soybean plants have vibrant green leaves, strong stems, and well-formed pods.",
+                "causes": "Soybeans are naturally rich in protein, fiber, and essential nutrients like iron, calcium, and omega-3 fatty acids, promoting overall health and nutrition.",
+                "natural_pesticides": [
+                    "Not applicable, as healthy soybean plants do not require treatment."
+                ]
+            },
+                "Squash___Powdery_mildew": {
+                    "symptoms": "White, powdery spots on leaves, stems, and sometimes fruit. Infected leaves may turn yellow, curl, and eventually dry out.",
+                    "causes": "Caused by the fungus *Podosphaera xanthii*, which thrives in warm, dry conditions with high humidity and spreads through airborne spores.",
+                    "natural_pesticides": [
+                        "Neem oil - Disrupts fungal reproduction and prevents spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+                        "Milk spray - Contains natural compounds that inhibit fungal growth.Mix 1 part milk (preferably whole milk) to 2-3 parts water.Repeat this for every after 7-10 days",
+                        "Sulfur spray - A traditional organic fungicide effective against powdery mildew.Use about 2-4 tablespoons per gallon of water.Apply as a foliar spray foe evry 7-14 days",
+                        "Baking soda solution - Alters leaf pH to create an inhospitable environment for fungi.Mix 1 tablespoon of baking soda in 1 gallon of water."
+                    ]
+                },
+                  "Strawberry___Leaf_scorch": {
+                        "symptoms": "Small, dark purple spots on leaves that enlarge and turn reddish-brown with yellow halos. Severe infections cause leaves to dry out and curl, reducing plant vigor.",
+                        "causes": "Caused by the fungus *Diplocarpon earlianum*, which thrives in warm, humid conditions and spreads through water splashes and infected plant debris.",
+                        "natural_pesticides": [
+                            "Neem oil - Acts as an antifungal and prevents spore germination.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+                            "Copper-based fungicides -Helps control fungal growth and prevent spread.Mix 3-4 g of copper-based fungicide per liter of water and spray every 7-10 days, avoiding flowering stage.",
+                            "Baking soda solution - Alters leaf surface pH, making it inhospitable for fungal growth.Mix 1 tablespoon of baking soda in 1 gallon of water.",
+                            "Garlic extract - Contains natural antifungal compounds that inhibit fungal growth.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil."
+                        ]
+                    },
+                        "Strawberry___healthy": {
+                            "symptoms": "No adverse symptoms; healthy strawberry plants have lush green leaves, strong runners, and bright red, firm fruit.",
+                            "causes": "Strawberries are naturally rich in vitamin C, antioxidants, fiber, and essential minerals, promoting overall health and well-being.",
+                            "natural_pesticides": [
+                                "Not applicable, as healthy strawberry plants do not require treatment."
+                            ]
+                        },
+                    
+    "Tomato___Bacterial_spot": {
+        "symptoms": "Water-soaked spots on leaves and fruit.",
+        "causes": "Caused by *Xanthomonas vesicatoria*.",
+        "natural_pesticides": ["Copper-based fungicides-Helps control fungal growth and prevent spread.Mix 3-4 g of copper-based fungicide per liter of water and spray every 7-10 days, avoiding flowering stage.",
+         "Neem oil-Antifungal properties help control fungal spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water."]
+    },
+    "Tomato___Early_blight": {
+        "symptoms": "Brown spots with concentric rings on leaves.",
+        "causes": "Caused by *Alternaria solani*.",
+        "natural_pesticides": ["Garlic spray-Acts as a natural antifungal agent.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil", 
+        "Neem oil-Antifungal properties help control fungal spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water."]
+    },
+    "Tomato___Late_blight": {
+        "symptoms": "Large water-soaked lesions, white mold.",
+        "causes": "Caused by *Phytophthora infestans*.",
+        "natural_pesticides": ["Baking soda spray-Disrupts fungal growth on leaves.Mix 1 tablespoon of baking soda in 1 gallon of water.", 
+        "Copper sulfate-Helps suppress fungal growth. Mix 1-2 tablespoons of copper sulfate in 1 gallon of water (adjust based on product concentration)"]
+    },
+        "Tomato___Leaf_Mold": {
+            "symptoms": "Yellowish spots on the upper leaf surface that turn brown over time. A velvety, olive-green to gray mold appears on the underside of infected leaves. Severe cases lead to leaf curling and defoliation.",
+            "causes": "Caused by the fungus *Passalora fulva* (formerly *Fulvia fulva*), which thrives in warm, humid environments and spreads through airborne spores and contaminated plant debris.",
+            "natural_pesticides": [
+                "Neem oil - Disrupts fungal reproduction and prevents further spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+                "Copper-based fungicides - Helps control fungal growth and prevent spread.Mix 3-4 g of copper-based fungicide per liter of water and spray every 7-10 days, avoiding flowering stage.",
+                "Baking soda solution - Alters leaf pH, making it inhospitable for fungal developmentMix 1 tablespoon of baking soda in 1 gallon of water.",
+                "Garlic extract - Contains natural antifungal compounds that inhibit mold growth.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil."
+            ]
+        },
+        
+            "Tomato___Septoria_leaf_spot": {
+                "symptoms": "Small, circular spots with dark brown edges and tan or gray centers on lower leaves. Spots may merge, causing leaves to yellow and drop prematurely.",
+                "causes": "Caused by the fungus *Septoria lycopersici*, which thrives in warm, humid conditions and spreads through water splashes, wind, and contaminated plant debris.",
+                "natural_pesticides": [
+                    "Neem oil - Acts as an antifungal and helps prevent spore germination.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+                    "Copper-based fungicides -Helps control fungal growth and prevent spread.Mix 3-4 g of copper-based fungicide per liter of water and spray every 7-10 days, avoiding flowering stage.",
+                    "Baking soda solution - Alters leaf pH, creating an inhospitable environment for fungiMix 1 tablespoon of baking soda in 1 gallon of water.",
+                    "Garlic extract - Contains natural antifungal compounds that inhibit fungal infections.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil."
+                ]
+            },
+
+    "Tomato___Spider_mites_Two-spotted_spider_mite": {
+        "symptoms": "Yellowing, stippling, and bronzing of leaves, often accompanied by fine webbing on the undersides. Severe infestations lead to leaf curling, drying, and plant weakening.",
+        "causes": "Caused by *Tetranychus urticae* (two-spotted spider mite), which thrives in hot, dry conditions and spreads through wind, infested plants, or garden tools.",
+        "natural_pesticides": [
+            "Neem oil - Disrupts mite reproduction and acts as a repellent.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+            "Insecticidal soap - Breaks down mite exoskeletons and prevents infestation.Mix 1 tbsp of liquid castile soap with 1 liter of water and spray directly on mites weekly.",
+            "Horticultural oil - Suffocates mites and their eggs upon contact.Mix 2 tbsp of neem or mineral oil with 1 liter of water and spray thoroughly on infested areas.",
+            "Garlic and chili spray - Acts as a natural repellent against mites.Blend 1 bulb garlic + 2 chilies with 1 liter water, strain, and spray every 5-7 days as a repellent."
+        ]
+    },
+        "Tomato___Target_Spot": {
+            "symptoms": "Small, dark brown spots with concentric rings resembling a target on leaves, stems, and fruit. Severe infections cause leaf yellowing, defoliation, and fruit lesions.",
+            "causes": "Caused by the fungus *Corynespora cassiicola*, which thrives in warm, humid conditions and spreads through wind, water splashes, and infected plant debris.",
+            "natural_pesticides": [
+                "Neem oil - Antifungal properties help control fungal spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+                "Copper-based fungicides -Helps control fungal growth and prevent spread.Mix 3-4 g of copper-based fungicide per liter of water and spray every 7-10 days, avoiding flowering stage.",
+                "Baking soda solution - Alters leaf pH, making it inhospitable for fungal development.Mix 1 tablespoon of baking soda in 1 gallon of water.",
+                "Garlic extract - Contains natural antifungal properties that inhibit fungal infections.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil."
+            ]
+        },
+            "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+                "symptoms": "Yellowing and upward curling of leaves, stunted plant growth, and reduced fruit production. Infected plants may develop thickened, brittle leaves.",
+                "causes": "Caused by the *Tomato Yellow Leaf Curl Virus (TYLCV)*, which is transmitted by whiteflies (*Bemisia tabaci*). The virus spreads through infected plants and contaminated tools.",
+                "natural_pesticides": [
+                    "Neem oil - Antifungal properties help control fungal spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+                    "Insecticidal soap - Helps reduce whitefly populations by breaking down their protective coating.Mix 1 tbsp castile soap in 1 liter of water and spray on the underside of leaves every 5 days.",
+                    "Garlic and chili spray - Acts as a natural deterrent against whiteflies.Blend 1 garlic bulb + 2 chilies in 1 liter of water, strain, and spray weekly on affected plants.",
+                    "Companion planting with marigolds - Repels whiteflies and reduces virus transmission.Plant marigolds near crops to naturally repel whiteflies and interrupt virus spread."
+                ]
+            },
+                "Tomato___Tomato_mosaic_virus": {
+                    "symptoms": "Mottled, light and dark green mosaic patterns on leaves, leaf curling, and stunted plant growth. Fruits may develop irregular ripening and brown internal streaks.",
+                    "causes": "Caused by the *Tomato Mosaic Virus (ToMV)*, which spreads through contaminated seeds, tools, hands, and infected plant debris. It is highly contagious and persistent in soil and surfaces.",
+                    "natural_pesticides": [
+                        "Neem oil - Antifungal properties help control fungal spread.Mix 2-4 tablespoons (1-2 ounces) of neem oil in 1 gallon of water.",
+                        "Milk spray - Contains natural compounds that inhibit virus growth.Mix 1 part milk (preferably whole milk) to 2-3 parts water.Repeat this for every after 7-10 days",
+                        "Garlic extract - Acts as a natural antiviral agent.Blend 3-4 garlic cloves in 1 quart of water, strain, and add 1 tablespoon of vegetable oil."
+                    ]
+                },
+            
+    "Tomato___healthy": {
+        "symptoms": "No visible disease symptoms.",
+        "causes": "Healthy plant.",
+        "natural_pesticides": ["Crop rotation, companion planting"]
+    }
+}
